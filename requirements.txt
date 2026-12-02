@@ -1,0 +1,42 @@
+# Web Frameworks & API
+fastapi==0.143.1
+uvicorn==0.51.0
+streamlit==1.60.0
+python-multipart==0.0.32
+httpx==0.28.1
+requests==2.34.2
+
+# Validation & Configuration
+pydantic==2.13.4
+pydantic-settings==2.15.0
+email-validator==2.2.0
+python-dotenv==1.2.2
+
+# Database (MongoDB Atlas)
+pymongo==4.11.2
+mongomock==4.3.0
+
+# AI Integration (Official Google Gen AI SDK)
+google-genai==2.29.0
+
+# Authentication & Security
+bcrypt==5.0.0
+PyJWT==2.10.1
+
+# Resume Parsing
+PyMuPDF==1.25.5
+python-docx==1.2.0
+
+# Speech-to-Text & Text-to-Speech
+edge-tts==7.4.2
+gTTS==2.5.4
+SpeechRecognition==3.14.2
+
+# Data Visualization & PDF Reports
+plotly==7.2.0
+pandas==3.0.3
+reportlab==5.1.0
+
+# Testing
+pytest==8.3.5
+pytest-asyncio==0.25.3

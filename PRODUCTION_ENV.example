@@ -1,0 +1,61 @@
+# ==============================================================================
+# TalentIQ — Production Environment Variable Template
+# Copy values into your hosting provider's Secret Manager / Environment Settings.
+# NEVER commit real secrets or .env files to source control.
+# ==============================================================================
+
+# --- Application ---
+APP_NAME=TalentIQ AI Interview Platform
+ENVIRONMENT=production
+DEBUG=false
+BACKEND_HOST=0.0.0.0
+BACKEND_PORT=8000
+FRONTEND_PORT=8501
+
+# Public URL of the deployed FastAPI backend (used by Streamlit ApiClient)
+BACKEND_URL=https://api.your-talentiq-domain.com
+
+# Comma-separated exact frontend origins allowed by CORS (no trailing slashes, no wildcards)
+CORS_ORIGINS=https://app.your-talentiq-domain.com
+
+# --- Security & JWT ---
+# Generate with: python -c "import secrets; print(secrets.token_urlsafe(48))"
+JWT_SECRET_KEY=REPLACE_WITH_64_CHAR_CRYPTOGRAPHIC_RANDOM_SECRET
+JWT_ALGORITHM=HS256
+JWT_ACCESS_TOKEN_EXPIRE_MINUTES=120
+RESET_TOKEN_EXPIRE_MINUTES=30
+
+# --- MongoDB Atlas ---
+# Ensure Atlas Network Access allows your backend host outbound IPs and TLS 1.2+ is enabled.
+MONGODB_URI=mongodb+srv://<db_user>:<db_password>@<cluster>.mongodb.net/?retryWrites=true&w=majority
+MONGODB_DB_NAME=talentiq_prod
+USE_MOCK_DB=false
+
+# --- Google Gemini API ---
+GEMINI_API_KEY=REPLACE_WITH_YOUR_GEMINI_API_KEY
+GEMINI_MODEL=gemini-2.5-flash
+GEMINI_TEMPERATURE=0.4
+GEMINI_TIMEOUT_SECONDS=45
+MOCK_AI=false
+
+# --- Speech & Audio ---
+# edge_tts is primary; gTTS activates automatically if Edge-TTS returns HTTP 403.
+TTS_PROVIDER=edge_tts
+STT_PROVIDER=speech_recognition
+MAX_AUDIO_UPLOAD_MB=15
+
+# --- File Uploads ---
+UPLOAD_DIR=uploads
+MAX_RESUME_SIZE_MB=5
+
+# --- Email (Optional SMTP for Forgot Password) ---
+SMTP_ENABLED=false
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=
+SMTP_PASSWORD=
+SMTP_FROM_EMAIL=noreply@your-talentiq-domain.com
+SMTP_USE_TLS=true
+
+# --- Coding Sandbox ---
+CODE_EXEC_TIMEOUT_SECONDS=5

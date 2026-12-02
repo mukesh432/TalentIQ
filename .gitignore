@@ -1,0 +1,64 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+venv/
+.venv/
+.venv*/
+env/
+ENV/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+
+# Testing and Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+
+# Logs and Temporary Files
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Local Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private Uploads
+uploads/*
+!uploads/.gitkeep
+
+# Generated Files
+generated_reports/
+*.mp3
+*.wav
+*.webm
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
